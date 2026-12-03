@@ -71,9 +71,9 @@ struct __attribute__((packed)) MsgFooter {
 // System and Link Management
 struct __attribute__((packed)) UGSStatusPayload {
     uint64_t uptime_ms;
+    uint16_t error_flags; // no error flags defined at this time
     Mode mode;
     uint8_t submode;
-    uint16_t error_flags; // no error flags defined at this time
 };
 
 struct __attribute__((packed)) AckPayload {
@@ -91,8 +91,9 @@ struct __attribute__((packed)) InvalidPayload {
 struct __attribute__((packed)) CmdSetModePayload {
     Mode mode;
     uint8_t submode;
-    uint16_t reserved[2];
+    uint8_t reserved[2];
 };
+static_assert(sizeof(CmdSetModePayload) == 4, "CmdSetModePayload must be 4 bytes");
 
 // This could be combined with some 1PPS signal
 // Or changed to an NTP style exchange

@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/james.browning/dev/learn/ugs/build/sim",
+  "command": "C:\\Users\\james.browning\\.installs\\mingw64\\bin\\c++.exe  @CMakeFiles/ugs_core.dir/includes_CXX.rsp -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles\\ugs_core.dir\\firmware\\src\\controller\\ugs_controller.cpp.obj -c C:\\Users\\james.browning\\dev\\learn\\ugs\\firmware\\src\\controller\\ugs_controller.cpp",
+  "file": "C:/Users/james.browning/dev/learn/ugs/firmware/src/controller/ugs_controller.cpp",
+  "output": "CMakeFiles/ugs_core.dir/firmware/src/controller/ugs_controller.cpp.obj"
+},
+{
+  "directory": "C:/Users/james.browning/dev/learn/ugs/build/sim",
+  "command": "C:\\Users\\james.browning\\.installs\\mingw64\\bin\\c++.exe  @CMakeFiles/ugs_core.dir/includes_CXX.rsp -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles\\ugs_core.dir\\firmware\\src\\view\\view_udp.cpp.obj -c C:\\Users\\james.browning\\dev\\learn\\ugs\\firmware\\src\\view\\view_udp.cpp",
+  "file": "C:/Users/james.browning/dev/learn/ugs/firmware/src/view/view_udp.cpp",
+  "output": "CMakeFiles/ugs_core.dir/firmware/src/view/view_udp.cpp.obj"
+},
+{
+  "directory": "C:/Users/james.browning/dev/learn/ugs/build/sim",
+  "command": "C:\\Users\\james.browning\\.installs\\mingw64\\bin\\c++.exe  @CMakeFiles/ugs_sim.dir/includes_CXX.rsp -std=c++20 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles\\ugs_sim.dir\\firmware\\sim\\main.cpp.obj -c C:\\Users\\james.browning\\dev\\learn\\ugs\\firmware\\sim\\main.cpp",
+  "file": "C:/Users/james.browning/dev/learn/ugs/firmware/sim/main.cpp",
+  "output": "CMakeFiles/ugs_sim.dir/firmware/sim/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/james.browning/dev/learn/ugs/build/sim",
+  "command": "C:\\Users\\james.browning\\.installs\\mingw64\\bin\\c++.exe  @CMakeFiles/ugs_sim.dir/includes_CXX.rsp -std=c++20 -Wall -Wextra -Wpedantic -g -O0 -o CMakeFiles\\ugs_sim.dir\\firmware\\src\\drivers\\sim\\drv_udp.cpp.obj -c C:\\Users\\james.browning\\dev\\learn\\ugs\\firmware\\src\\drivers\\sim\\drv_udp.cpp",
+  "file": "C:/Users/james.browning/dev/learn/ugs/firmware/src/drivers/sim/drv_udp.cpp",
+  "output": "CMakeFiles/ugs_sim.dir/firmware/src/drivers/sim/drv_udp.cpp.obj"
+}
+]

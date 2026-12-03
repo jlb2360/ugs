@@ -1,0 +1,2 @@
+C:\Users\james.browning\.installs\mingw64\bin\ar.exe qc libugs_core.a CMakeFiles/ugs_core.dir/firmware/src/controller/ugs_controller.cpp.obj CMakeFiles/ugs_core.dir/firmware/src/view/view_udp.cpp.obj
+C:\Users\james.browning\.installs\mingw64\bin\ranlib.exe libugs_core.a
