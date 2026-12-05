@@ -6,6 +6,7 @@
 #include "ugs_codec.hpp"
 #include "ugs_model.hpp"
 #include "ugs_protocol.hpp"
+#include "ugs_types.hpp"
 
 namespace ugs {
 
@@ -15,6 +16,8 @@ public:
     bool send_status(const UgsModel& model, uint64_t now_us) noexcept;
     bool send_ack(uint16_t acked_seq_num, uint64_t wall_time_us) noexcept;
     bool send_invalid(uint16_t acked_seq_num, uint64_t wall_time_us) noexcept;
+    bool send_env(const EnvSample& sample, uint64_t wall_time_us) noexcept;
+    bool send_mag(const MagSample& sample, uint64_t wall_time_us) noexcept;
 
 private:
     template <typename PayloadT>

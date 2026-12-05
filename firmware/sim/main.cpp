@@ -6,6 +6,8 @@
 #include <thread>
 
 #include "drv_udp.hpp"
+#include "drv_mag.hpp"
+#include "drv_bme280.hpp"
 #include "ugs_controller.hpp"
 #include "ugs_model.hpp"
 #include "view_udp.hpp"
@@ -37,6 +39,17 @@ int main() {
         std::cerr << "[SIM] Failed to initialize UDP driver on port " << kLocalPort << "\n";
         return 1;
     }
+
+    if (!ugs::drv::env_init()){
+        std::cerr << "[SIM] Failed to initialize BME280 driver " << "\n";
+        return 1;
+    }
+
+    if (!ugs::drv::mag_init()){
+        std::cerr << "[SIM] Failed to initialize MAG driver " << "\n";
+        return 1;
+    }
+
 
     ugs::UgsModel       model(now_us());
     ugs::ViewUdp        view;

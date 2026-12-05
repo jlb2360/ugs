@@ -47,6 +47,8 @@ if(UGS_BUILD_SIM)
     add_executable(ugs_sim
         firmware/sim/main.cpp
         firmware/src/drivers/sim/drv_udp.cpp
+        firmware/src/drivers/sim/drv_bme280.cpp
+        firmware/src/drivers/sim/drv_mag.cpp
     )
 
     target_link_libraries(ugs_sim PRIVATE ugs_core)

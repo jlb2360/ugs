@@ -1,4 +1,0 @@
-C:/Users/james.browning/dev/learn/ugs/build/sim/CMakeFiles/ugs_core.dir
-C:/Users/james.browning/dev/learn/ugs/build/sim/CMakeFiles/ugs_sim.dir
-C:/Users/james.browning/dev/learn/ugs/build/sim/CMakeFiles/edit_cache.dir
-C:/Users/james.browning/dev/learn/ugs/build/sim/CMakeFiles/rebuild_cache.dir

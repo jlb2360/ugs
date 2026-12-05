@@ -60,5 +60,23 @@ bool ViewUdp::send_invalid(uint16_t acked_seq_num, uint64_t wall_time_us) noexce
     );
 }
 
+bool ViewUdp::send_env(const EnvSample& sample, uint64_t wall_time_us) noexcept {
+    proto::StreamEnvPayload payload{};
+    payload.temp_c       = sample.temp_c;
+    payload.pressure_hpa = sample.pressure_hpa;
+    payload.humidity_rh  = sample.humidity_rh;
+
+    return transmit(proto::MsgId::StreamEnv, wall_time_us, payload);
+}
+
+
+bool ViewUdp::send_mag(const MagSample& sample, uint64_t wall_time_us) noexcept {
+    proto::StreamMagPayload payload{};
+    payload.x_ut = sample.x_ut;
+    payload.y_ut = sample.y_ut;
+    payload.z_ut = sample.z_ut;
+
+    return transmit(proto::MsgId::StreamMag, wall_time_us, payload);
+}
 
 }
