@@ -11,36 +11,37 @@
 namespace ugs {
     
    struct EnvSample {
-        uint64_t timestamp_us = 0;
-        float    temp_c = 0.0f;
-        float    pressure_hpa = 0.0f;
-        float    humidity_rh = 0.0f;
-        bool     valid = false;
+        uint64_t timestamp_us   = 0;
+        float    temp_c         = 0.0f;
+        float    pressure_hpa   = 0.0f;
+        float    humidity_rh    = 0.0f;
+        bool     valid          = false;
     };
 
     struct MagSample {
-        uint64_t timestamp_us = 0;
-        float    x_ut = 0.0f;
-        float    y_ut = 0.0f;
-        float    z_ut = 0.0f;
-        bool     valid = false;
+        uint64_t timestamp_us   = 0;
+        float    x_ut           = 0.0f;
+        float    y_ut           = 0.0f;
+        float    z_ut           = 0.0f;
+        bool     valid          = false;
     };
 
     struct AudioIqView {
         uint64_t timestamp_us   = 0;
         uint32_t sample_rate_hz = 0;
-        std::span<const int16_t> iq_data{}; // Interleaved: I0, Q0, I1, Q1... (2 * num_pairs)
+        std::span<const int16_t> audio_samples{}; // real-valued audio
         bool     valid          = false;
     };
 
     struct DetectionEvent {
-        uint64_t timestamp_us;
-        uint32_t event_id;
-        uint8_t  confidence;
-        float    acoustic_rms;
-        float    peak_freq_hz;
-        float    mag_delta_ut;
-        EnvSample env;
+        uint64_t timestamp_us   = 0;
+        uint32_t event_id       = 0;
+        uint8_t  confidence     = 0;
+        float    acoustic_rms   = 0;
+        float    peak_freq_hz   = 0;
+        float    mag_delta_ut   = 0;
+        bool     valid          = false;
+        EnvSample env{};
     }; 
 
 }

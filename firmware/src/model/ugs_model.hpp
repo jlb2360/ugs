@@ -70,6 +70,10 @@ public:
         latest_mag_.valid = false;
     }
 
+    // needs to be added
+    // The detection will be filled by the process_data
+    void process_data(DetectionEvent *det) noexcept;
+
 
 private:
     uint64_t    boot_time_us_    = 0;
@@ -81,6 +85,16 @@ private:
     // data to be filled from a driver
     EnvSample latest_env_{};    
     MagSample latest_mag_{};
+    AudioIqView latest_audio_{};
+
+    // data for the audio processing
+    float lta_ = 0.0f;
+    float sta_ = 0.0f;
+
+    // audio processing configurable paramaters
+    float alpha_s = 0.00125; // 50 ms with 16 kHz
+    float alpha_l = 0.00003125; // 2.0 s with 16 kHz
+    float warmup_time = 0.5; // let LTA find the noise floor over 0.5 s
 
 };
 

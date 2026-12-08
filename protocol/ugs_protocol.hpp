@@ -6,7 +6,7 @@
 namespace ugs::proto {
 
 
-constexpr uint16_t kAudioIqPairsPerPacket = 256;
+constexpr uint16_t kAudioPerPacket= 512;
 
 enum class MsgId : uint8_t {
     // 0x00 - 0x1F: System & Link Management
@@ -22,7 +22,7 @@ enum class MsgId : uint8_t {
 
 
     // 0x40 - 0x5F: Raw Sensor Streams (only valid during certian test submodes)
-    StreamAudioIQ   = 0x40,
+    StreamAudio   = 0x40,
     StreamMag       = 0x41,
     StreamEnv       = 0x42,
 
@@ -108,11 +108,11 @@ struct __attribute__((packed)) CmdConfigurePayload {
 
 // Outputs for test modes
 
-struct __attribute__((packed)) StreamAudioIqPayload{
+struct __attribute__((packed)) StreamAudioPayload{
     uint32_t sample_rate_hz;
     uint16_t num_pairs;
     uint16_t reserved;
-    int16_t iq_data[kAudioIqPairsPerPacket * 2]; // Interleaved: I0, Q0, I1, Q1
+    int16_t iq_data[kAudioPerPacket]; 
 };
 
 struct __attribute__((packed)) StreamMagPayload{
